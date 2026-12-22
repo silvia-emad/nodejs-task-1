@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "fname": "silvia",
+    "lname": "emad",
+    "city": "asiut"
+  },
+  {
+    "id": 2,
+    "fname": "samir",
+    "lname": "emad",
+    "city": "ciro"
+  },
+  {
+    "id": 3,
+    "fname": "emad",
+    "lname": "samir",
+    "city": "asiut"
+  },
+  {
+    "id": 4,
+    "fname": "omar",
+    "lname": "ahmed",
+    "city": "giza"
+  },
+  {
+    "id": 5,
+    "fname": "ali",
+    "lname": "ahmed",
+    "city": "giza"
+  },
+  {
+    "id": 6,
+    "fname": "mary",
+    "lname": "ezzat",
+    "city": "cairo"
+  },
+  {
+    "id": 7,
+    "fname": "sam",
+    "lname": "emad",
+    "city": "asiut"
+  },
+  {
+    "id": 8,
+    "fname": "sarah",
+    "lname": "emad",
+    "city": "asiut"
+  },
+  {
+    "id": 9,
+    "fname": "khaled",
+    "lname": "emad",
+    "city": "cairo"
+  },
+  {
+    "id": "10",
+    "fname": "sam",
+    "lname": "noah",
+    "age": 33,
+    "city": "cairo"
+  }
+]
